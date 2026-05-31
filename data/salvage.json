@@ -1,0 +1,1346 @@
+[
+  {
+    "uuid": "eb5518a8-b01f-479e-9b08-40602afdc570",
+    "hullName": "RMS Hintz",
+    "vesselClass": "Liner",
+    "sankYear": 1750,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 1657,
+    "estBullionUsd": 351000000,
+    "latitude": 31.293,
+    "longitude": -152.152,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 1843,
+      "recoveredPct": 79
+    }
+  },
+  {
+    "uuid": "32f3010b-9e31-49d6-8c4f-01ec71875f1a",
+    "hullName": "SS Rau",
+    "vesselClass": "Galleon",
+    "sankYear": 1706,
+    "oceanRegion": "North Atlantic",
+    "depthM": 1965,
+    "estBullionUsd": 40000000,
+    "latitude": -3.887,
+    "longitude": 37.314,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 3743,
+      "recoveredPct": 77
+    }
+  },
+  {
+    "uuid": "91d064ae-20dd-4362-be78-4be12b7feece",
+    "hullName": "HMS Beier",
+    "vesselClass": "Clipper",
+    "sankYear": 1928,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 3841,
+    "estBullionUsd": 294000000,
+    "latitude": 38.108,
+    "longitude": -14.03,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 4191,
+      "recoveredPct": 12
+    }
+  },
+  {
+    "uuid": "00c6f5b8-d56d-4b87-88e0-41b72706213a",
+    "hullName": "SS Kerluke",
+    "vesselClass": "Liner",
+    "sankYear": 1858,
+    "oceanRegion": "Mediterranean",
+    "depthM": 205,
+    "estBullionUsd": 331000000,
+    "latitude": -25.916,
+    "longitude": 70.435,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 1791,
+      "recoveredPct": 24
+    }
+  },
+  {
+    "uuid": "e06092f9-2288-4180-887e-02a49cfe6629",
+    "hullName": "SMS Stanton",
+    "vesselClass": "Frigate",
+    "sankYear": 1940,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 5781,
+    "estBullionUsd": 400000000,
+    "latitude": -31.556,
+    "longitude": -40.006,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 4111,
+      "recoveredPct": 64
+    }
+  },
+  {
+    "uuid": "e1519e4c-1ea7-4621-83c9-e27a5a2cdd81",
+    "hullName": "SMS Kuhn",
+    "vesselClass": "Liner",
+    "sankYear": 1785,
+    "oceanRegion": "South Pacific",
+    "depthM": 3882,
+    "estBullionUsd": 395000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 602,
+      "recoveredPct": 53
+    }
+  },
+  {
+    "uuid": "8c745dad-7193-4f5e-a4d9-6328679aec6b",
+    "hullName": "RMS Schaden-Lueilwitz",
+    "vesselClass": "Steamer",
+    "sankYear": 1925,
+    "oceanRegion": "North Atlantic",
+    "depthM": 47,
+    "estBullionUsd": 332000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 2190,
+      "recoveredPct": 30
+    }
+  },
+  {
+    "uuid": "664b3d1f-f4f9-4518-8606-aa1489358245",
+    "hullName": "SS Moen",
+    "vesselClass": "Steamer",
+    "sankYear": 1700,
+    "oceanRegion": "North Atlantic",
+    "depthM": 1823,
+    "estBullionUsd": 404000000,
+    "latitude": -23.277,
+    "longitude": -80.983,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 2795,
+      "recoveredPct": 54
+    }
+  },
+  {
+    "uuid": "8e45be7e-2af0-4e07-894d-631db33d2913",
+    "hullName": "SMS Kuhn",
+    "vesselClass": "Liner",
+    "sankYear": 1691,
+    "oceanRegion": "Mediterranean",
+    "depthM": 3884,
+    "estBullionUsd": 365000000,
+    "latitude": 41.143,
+    "longitude": 117.032,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 3590,
+      "recoveredPct": 19
+    }
+  },
+  {
+    "uuid": "b0836288-19e9-4334-81da-9fdbb679bc9c",
+    "hullName": "USS Christiansen",
+    "vesselClass": "Clipper",
+    "sankYear": 1837,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 1467,
+    "estBullionUsd": 388000000,
+    "latitude": -52.982,
+    "longitude": -154.192,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 2439,
+      "recoveredPct": 40
+    }
+  },
+  {
+    "uuid": "61dbaa60-0e41-452e-9f0a-814a6360a7fa",
+    "hullName": "SS Abernathy",
+    "vesselClass": "Steamer",
+    "sankYear": 1861,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 1086,
+    "estBullionUsd": 399000000,
+    "latitude": -9.383,
+    "longitude": -41.739,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 3238,
+      "recoveredPct": 14
+    }
+  },
+  {
+    "uuid": "033bd88d-8a32-4d55-b002-e26da405f404",
+    "hullName": "USS Schowalter",
+    "vesselClass": "Steamer",
+    "sankYear": 1849,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 872,
+    "estBullionUsd": 370000000,
+    "latitude": 15.054,
+    "longitude": -143.123,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 1138,
+      "recoveredPct": 27
+    }
+  },
+  {
+    "uuid": "c3407bb4-cba9-4f27-9325-6c0bcca4afde",
+    "hullName": "SS Bernhard",
+    "vesselClass": "Clipper",
+    "sankYear": 1939,
+    "oceanRegion": "Mediterranean",
+    "depthM": 5421,
+    "estBullionUsd": 38000000,
+    "latitude": -28.425,
+    "longitude": 123.12,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 145,
+      "recoveredPct": 25
+    }
+  },
+  {
+    "uuid": "0985f28d-aca6-4566-b961-7bc0a93ab0d7",
+    "hullName": "MV Schuppe",
+    "vesselClass": "Steamer",
+    "sankYear": 1902,
+    "oceanRegion": "Mediterranean",
+    "depthM": 1385,
+    "estBullionUsd": 391000000,
+    "latitude": -14.754,
+    "longitude": -108.648,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 2013,
+      "recoveredPct": 3
+    }
+  },
+  {
+    "uuid": "90249dc7-287d-4ba9-9680-848d013ce571",
+    "hullName": "SMS Spencer",
+    "vesselClass": "Frigate",
+    "sankYear": 1701,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 5226,
+    "estBullionUsd": 136000000,
+    "latitude": -30.929,
+    "longitude": -23.017,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 3270,
+      "recoveredPct": 35
+    }
+  },
+  {
+    "uuid": "30d4041f-74aa-444c-a04d-46bb80f63790",
+    "hullName": "HMS Will",
+    "vesselClass": "Steamer",
+    "sankYear": 1913,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 397,
+    "estBullionUsd": 91000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 3993,
+      "recoveredPct": 24
+    }
+  },
+  {
+    "uuid": "3018dad9-3255-4ee3-b4e0-3d078c1ccfdf",
+    "hullName": "SMS Hauck",
+    "vesselClass": "U-Boat",
+    "sankYear": 1760,
+    "oceanRegion": "North Atlantic",
+    "depthM": 1291,
+    "estBullionUsd": 222000000,
+    "latitude": -48.398,
+    "longitude": 104.889,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 3751,
+      "recoveredPct": 64
+    }
+  },
+  {
+    "uuid": "fdeed51d-85ff-42fa-be4d-5670c5813bb3",
+    "hullName": "USS Erdman",
+    "vesselClass": "Ironclad",
+    "sankYear": 1703,
+    "oceanRegion": "North Atlantic",
+    "depthM": 109,
+    "estBullionUsd": 201000000,
+    "latitude": 50.505,
+    "longitude": 38.228,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 3337,
+      "recoveredPct": 26
+    }
+  },
+  {
+    "uuid": "526a2e5d-b02b-40eb-b41e-e5a23011a444",
+    "hullName": "HMS Gutkowski",
+    "vesselClass": "U-Boat",
+    "sankYear": 1824,
+    "oceanRegion": "South Pacific",
+    "depthM": 3967,
+    "estBullionUsd": 58000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 3566,
+      "recoveredPct": 9
+    }
+  },
+  {
+    "uuid": "ec46f669-e632-4080-ba2f-5c15fdbaa3a2",
+    "hullName": "MV Lakin",
+    "vesselClass": "Clipper",
+    "sankYear": 1705,
+    "oceanRegion": "Mediterranean",
+    "depthM": 2933,
+    "estBullionUsd": 129000000,
+    "latitude": -29.111,
+    "longitude": -54.931,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 2758,
+      "recoveredPct": 11
+    }
+  },
+  {
+    "uuid": "308fe6b5-0234-4295-97e4-fc4d553867c6",
+    "hullName": "RMS Jacobs",
+    "vesselClass": "Liner",
+    "sankYear": 1712,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 2727,
+    "estBullionUsd": 19000000,
+    "latitude": -47.247,
+    "longitude": 137.096,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 587,
+      "recoveredPct": 56
+    }
+  },
+  {
+    "uuid": "d60bb874-99d5-4b0c-88d1-eb61b1a4df51",
+    "hullName": "USS Bayer",
+    "vesselClass": "Steamer",
+    "sankYear": 1718,
+    "oceanRegion": "North Atlantic",
+    "depthM": 197,
+    "estBullionUsd": 108000000,
+    "latitude": -39.805,
+    "longitude": 67.915,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 838,
+      "recoveredPct": 4
+    }
+  },
+  {
+    "uuid": "808e63c8-e7e0-48f2-9bc5-f59ac0c709ff",
+    "hullName": "HMS MacGyver",
+    "vesselClass": "Ironclad",
+    "sankYear": 1815,
+    "oceanRegion": "North Atlantic",
+    "depthM": 3192,
+    "estBullionUsd": 397000000,
+    "latitude": 15.164,
+    "longitude": 82.027,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 2090,
+      "recoveredPct": 3
+    }
+  },
+  {
+    "uuid": "4aa568c7-05dc-4118-b9ea-5f3abfe5d1df",
+    "hullName": "RMS Gleason",
+    "vesselClass": "Frigate",
+    "sankYear": 1864,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 1787,
+    "estBullionUsd": 144000000,
+    "latitude": 20.481,
+    "longitude": -6.946,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 2085,
+      "recoveredPct": 53
+    }
+  },
+  {
+    "uuid": "421c9468-918d-47b0-9949-4580d8d4d228",
+    "hullName": "RMS Gibson",
+    "vesselClass": "Liner",
+    "sankYear": 1891,
+    "oceanRegion": "Mediterranean",
+    "depthM": 3164,
+    "estBullionUsd": 80000000,
+    "latitude": 44.691,
+    "longitude": 45.693,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 3440,
+      "recoveredPct": 39
+    }
+  },
+  {
+    "uuid": "1fb5ddbc-46ce-437d-84ed-023fc368439d",
+    "hullName": "USS Walter",
+    "vesselClass": "Frigate",
+    "sankYear": 1923,
+    "oceanRegion": "South Pacific",
+    "depthM": 4862,
+    "estBullionUsd": 143000000,
+    "latitude": -23.372,
+    "longitude": 36.979,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 261,
+      "recoveredPct": 53
+    }
+  },
+  {
+    "uuid": "73e2da57-b66d-4635-a33f-bf931f15d851",
+    "hullName": "MV Wyman-Mann",
+    "vesselClass": "Steamer",
+    "sankYear": 1758,
+    "oceanRegion": "South Pacific",
+    "depthM": 2296,
+    "estBullionUsd": 277000000,
+    "latitude": -8.929,
+    "longitude": -90.426,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 2454,
+      "recoveredPct": 30
+    }
+  },
+  {
+    "uuid": "78c6473b-27f1-4354-86c5-649af710f6b0",
+    "hullName": "SS Gerlach",
+    "vesselClass": "U-Boat",
+    "sankYear": 1714,
+    "oceanRegion": "North Atlantic",
+    "depthM": 2724,
+    "estBullionUsd": 453000000,
+    "latitude": 12.636,
+    "longitude": -44.926,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 2407,
+      "recoveredPct": 32
+    }
+  },
+  {
+    "uuid": "3e15bad3-9f63-402a-b847-48f1c0869204",
+    "hullName": "HMS Botsford",
+    "vesselClass": "Ironclad",
+    "sankYear": 1693,
+    "oceanRegion": "Mediterranean",
+    "depthM": 5513,
+    "estBullionUsd": 89000000,
+    "latitude": -40.278,
+    "longitude": -36.705,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 378,
+      "recoveredPct": 64
+    }
+  },
+  {
+    "uuid": "9dcc7996-e031-44a7-b840-93f81e2a8c4b",
+    "hullName": "MV Heaney",
+    "vesselClass": "Ironclad",
+    "sankYear": 1905,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 303,
+    "estBullionUsd": 381000000,
+    "latitude": 58.096,
+    "longitude": -24.908,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 1561,
+      "recoveredPct": 7
+    }
+  },
+  {
+    "uuid": "f02adda4-fc16-4805-8c3f-d05222f3c261",
+    "hullName": "RMS Reilly-Schaefer",
+    "vesselClass": "Clipper",
+    "sankYear": 1938,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 4389,
+    "estBullionUsd": 177000000,
+    "latitude": 35.601,
+    "longitude": -93.233,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 1499,
+      "recoveredPct": 14
+    }
+  },
+  {
+    "uuid": "fc71437c-cd11-42c5-8140-236c9667c723",
+    "hullName": "SMS Durgan",
+    "vesselClass": "Liner",
+    "sankYear": 1831,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 3771,
+    "estBullionUsd": 302000000,
+    "latitude": 17.604,
+    "longitude": -140.389,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 425,
+      "recoveredPct": 26
+    }
+  },
+  {
+    "uuid": "49b70ba8-c4c7-4330-89d8-d414a39291e9",
+    "hullName": "RMS Gutmann",
+    "vesselClass": "Galleon",
+    "sankYear": 1758,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 4651,
+    "estBullionUsd": 376000000,
+    "latitude": 36.997,
+    "longitude": -24.258,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 4196,
+      "recoveredPct": 36
+    }
+  },
+  {
+    "uuid": "4230f021-bae8-4c82-b753-fefd66bffbb6",
+    "hullName": "MV Rogahn",
+    "vesselClass": "Clipper",
+    "sankYear": 1825,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 4252,
+    "estBullionUsd": 268000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 1223,
+      "recoveredPct": 73
+    }
+  },
+  {
+    "uuid": "a5485026-18be-4cad-a2fd-601d28e8f5b2",
+    "hullName": "RMS Jakubowski",
+    "vesselClass": "Liner",
+    "sankYear": 1876,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 1534,
+    "estBullionUsd": 36000000,
+    "latitude": 53.156,
+    "longitude": -154.959,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 2844,
+      "recoveredPct": 3
+    }
+  },
+  {
+    "uuid": "f901b3d8-39af-4bd0-bfe7-5d0b46f83893",
+    "hullName": "USS Lehner",
+    "vesselClass": "U-Boat",
+    "sankYear": 1931,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 5755,
+    "estBullionUsd": 434000000,
+    "latitude": 12.576,
+    "longitude": -141.237,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 372,
+      "recoveredPct": 40
+    }
+  },
+  {
+    "uuid": "30427ab5-a276-46d5-82d8-68c7a6040b10",
+    "hullName": "USS Towne",
+    "vesselClass": "Galleon",
+    "sankYear": 1810,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 3104,
+    "estBullionUsd": 121000000,
+    "latitude": -43.34,
+    "longitude": -134.306,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 2033,
+      "recoveredPct": 73
+    }
+  },
+  {
+    "uuid": "48cd519e-bd71-4015-89b5-b53a748af3aa",
+    "hullName": "SMS Balistreri",
+    "vesselClass": "Liner",
+    "sankYear": 1809,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 645,
+    "estBullionUsd": 123000000,
+    "latitude": 2.183,
+    "longitude": 61.001,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 1099,
+      "recoveredPct": 28
+    }
+  },
+  {
+    "uuid": "76f610a0-9a2d-412e-9099-74d7463a3aad",
+    "hullName": "SS Tromp",
+    "vesselClass": "Frigate",
+    "sankYear": 1750,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 3928,
+    "estBullionUsd": 227000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 2234,
+      "recoveredPct": 39
+    }
+  },
+  {
+    "uuid": "d56555a9-e6d3-4d30-a28d-3ca72fec6b60",
+    "hullName": "MV Kautzer",
+    "vesselClass": "Steamer",
+    "sankYear": 1914,
+    "oceanRegion": "Mediterranean",
+    "depthM": 1983,
+    "estBullionUsd": 249000000,
+    "latitude": -40.651,
+    "longitude": 14.138,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 3527,
+      "recoveredPct": 50
+    }
+  },
+  {
+    "uuid": "f0c91d10-696e-47a1-bab7-c66ca07e0115",
+    "hullName": "SS Wolf",
+    "vesselClass": "Clipper",
+    "sankYear": 1785,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 906,
+    "estBullionUsd": 262000000,
+    "latitude": 24.369,
+    "longitude": 52.527,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 2611,
+      "recoveredPct": 4
+    }
+  },
+  {
+    "uuid": "daab49d7-0d9f-4f5e-afe5-3d515ea2cb52",
+    "hullName": "USS Gutkowski",
+    "vesselClass": "Steamer",
+    "sankYear": 1875,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 2980,
+    "estBullionUsd": 450000000,
+    "latitude": -6.425,
+    "longitude": -69.931,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 2828,
+      "recoveredPct": 23
+    }
+  },
+  {
+    "uuid": "7792b93b-152c-46d3-81ab-54ef85436cf2",
+    "hullName": "SS Green",
+    "vesselClass": "U-Boat",
+    "sankYear": 1760,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 1487,
+    "estBullionUsd": 301000000,
+    "latitude": 27.835,
+    "longitude": -74.426,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 914,
+      "recoveredPct": 16
+    }
+  },
+  {
+    "uuid": "542175df-ca31-4dc3-b4f3-09c8d95c9488",
+    "hullName": "MV Stracke",
+    "vesselClass": "Galleon",
+    "sankYear": 1721,
+    "oceanRegion": "Mediterranean",
+    "depthM": 3259,
+    "estBullionUsd": 102000000,
+    "latitude": -15.085,
+    "longitude": -99.347,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 618,
+      "recoveredPct": 45
+    }
+  },
+  {
+    "uuid": "9362f9f5-bcac-47a0-bfb5-ec85b605c5c8",
+    "hullName": "RMS Tromp",
+    "vesselClass": "Liner",
+    "sankYear": 1883,
+    "oceanRegion": "Mediterranean",
+    "depthM": 2197,
+    "estBullionUsd": 462000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 2060,
+      "recoveredPct": 55
+    }
+  },
+  {
+    "uuid": "da07bf8b-51fb-4bf2-bd99-3e33a35b4614",
+    "hullName": "SS Kshlerin",
+    "vesselClass": "Ironclad",
+    "sankYear": 1896,
+    "oceanRegion": "South Pacific",
+    "depthM": 5324,
+    "estBullionUsd": 357000000,
+    "latitude": 54.231,
+    "longitude": 128.578,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 891,
+      "recoveredPct": 15
+    }
+  },
+  {
+    "uuid": "1bdfe02e-50d4-40b9-aba5-bef3b6a109fe",
+    "hullName": "MV Lang",
+    "vesselClass": "Frigate",
+    "sankYear": 1934,
+    "oceanRegion": "North Atlantic",
+    "depthM": 3919,
+    "estBullionUsd": 274000000,
+    "latitude": -43.385,
+    "longitude": -9.985,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 304,
+      "recoveredPct": 22
+    }
+  },
+  {
+    "uuid": "c2dae947-cc4d-4600-a8a0-7b55c51328b6",
+    "hullName": "USS Wintheiser",
+    "vesselClass": "Liner",
+    "sankYear": 1857,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 4446,
+    "estBullionUsd": 387000000,
+    "latitude": -12.127,
+    "longitude": 3.703,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 1038,
+      "recoveredPct": 27
+    }
+  },
+  {
+    "uuid": "12d546c3-3f80-48fe-b035-4feef0f5b745",
+    "hullName": "MV Lind",
+    "vesselClass": "Clipper",
+    "sankYear": 1710,
+    "oceanRegion": "Mediterranean",
+    "depthM": 505,
+    "estBullionUsd": 155000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 2999,
+      "recoveredPct": 51
+    }
+  },
+  {
+    "uuid": "dc39a4be-639e-4ec8-a2f2-29a2a8f4e2dd",
+    "hullName": "HMS Smitham",
+    "vesselClass": "Clipper",
+    "sankYear": 1857,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 2062,
+    "estBullionUsd": 426000000,
+    "latitude": 5.336,
+    "longitude": -51.222,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 526,
+      "recoveredPct": 14
+    }
+  },
+  {
+    "uuid": "7fbd4c61-ee4b-4939-ad26-b100e2b85c37",
+    "hullName": "MV Considine",
+    "vesselClass": "Ironclad",
+    "sankYear": 1692,
+    "oceanRegion": "North Atlantic",
+    "depthM": 546,
+    "estBullionUsd": 10000000,
+    "latitude": -35.522,
+    "longitude": 66.896,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 3975,
+      "recoveredPct": 30
+    }
+  },
+  {
+    "uuid": "3912edad-3d05-4e39-a66a-f0ce98eb631a",
+    "hullName": "SS Reichel",
+    "vesselClass": "Ironclad",
+    "sankYear": 1940,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 1122,
+    "estBullionUsd": 84000000,
+    "latitude": 48.105,
+    "longitude": -67.253,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 3019,
+      "recoveredPct": 46
+    }
+  },
+  {
+    "uuid": "e71eab00-622e-4e76-abad-65dfbb317f8d",
+    "hullName": "RMS Lockman",
+    "vesselClass": "Galleon",
+    "sankYear": 1689,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 281,
+    "estBullionUsd": 16000000,
+    "latitude": 9.682,
+    "longitude": -13.971,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 3226,
+      "recoveredPct": 66
+    }
+  },
+  {
+    "uuid": "80523481-fa20-4479-8418-98affa8fac32",
+    "hullName": "MV Heller",
+    "vesselClass": "Frigate",
+    "sankYear": 1812,
+    "oceanRegion": "Mediterranean",
+    "depthM": 2561,
+    "estBullionUsd": 159000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 3740,
+      "recoveredPct": 64
+    }
+  },
+  {
+    "uuid": "dd74a3f6-26de-4851-a778-4fc81db6c43d",
+    "hullName": "SMS Cartwright",
+    "vesselClass": "Ironclad",
+    "sankYear": 1701,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 1875,
+    "estBullionUsd": 83000000,
+    "latitude": -53.953,
+    "longitude": -125.543,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 632,
+      "recoveredPct": 51
+    }
+  },
+  {
+    "uuid": "796d9563-3e67-43c9-9aa1-26ad07d898bb",
+    "hullName": "HMS Reinger",
+    "vesselClass": "Galleon",
+    "sankYear": 1732,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 5139,
+    "estBullionUsd": 352000000,
+    "latitude": -7.669,
+    "longitude": 33.921,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 369,
+      "recoveredPct": 71
+    }
+  },
+  {
+    "uuid": "0642f88c-f398-41e7-9d6c-0398d0d8a7fe",
+    "hullName": "USS Murphy",
+    "vesselClass": "Liner",
+    "sankYear": 1937,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 3105,
+    "estBullionUsd": 382000000,
+    "latitude": -15.684,
+    "longitude": 113.541,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 1583,
+      "recoveredPct": 48
+    }
+  },
+  {
+    "uuid": "c94c1bc9-723c-4fb0-912f-0abb27bc5c3a",
+    "hullName": "MV Schmitt",
+    "vesselClass": "Ironclad",
+    "sankYear": 1872,
+    "oceanRegion": "North Atlantic",
+    "depthM": 3545,
+    "estBullionUsd": 477000000,
+    "latitude": -30.53,
+    "longitude": -131.58,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 3164,
+      "recoveredPct": 23
+    }
+  },
+  {
+    "uuid": "73cc6235-4789-4556-a48c-55d8822624ad",
+    "hullName": "SMS Ankunding",
+    "vesselClass": "Steamer",
+    "sankYear": 1905,
+    "oceanRegion": "Mediterranean",
+    "depthM": 2233,
+    "estBullionUsd": 88000000,
+    "latitude": 58.815,
+    "longitude": 0.581,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 1135,
+      "recoveredPct": 59
+    }
+  },
+  {
+    "uuid": "e82da063-599e-4fe2-a40f-131adac16c5c",
+    "hullName": "SS Conroy-Effertz",
+    "vesselClass": "Steamer",
+    "sankYear": 1685,
+    "oceanRegion": "South Pacific",
+    "depthM": 4729,
+    "estBullionUsd": 464000000,
+    "latitude": -11.582,
+    "longitude": 86.39,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 195,
+      "recoveredPct": 48
+    }
+  },
+  {
+    "uuid": "04959d31-480f-4e55-818c-ddc8229057ee",
+    "hullName": "USS Bechtelar",
+    "vesselClass": "Liner",
+    "sankYear": 1708,
+    "oceanRegion": "North Atlantic",
+    "depthM": 5324,
+    "estBullionUsd": 68000000,
+    "latitude": 42.435,
+    "longitude": 95.469,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 2530,
+      "recoveredPct": 53
+    }
+  },
+  {
+    "uuid": "2a9ba533-2663-4315-aa8e-ad4d313de79d",
+    "hullName": "RMS Schuppe",
+    "vesselClass": "Galleon",
+    "sankYear": 1910,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 2243,
+    "estBullionUsd": 29000000,
+    "latitude": 33.88,
+    "longitude": 22.068,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 391,
+      "recoveredPct": 58
+    }
+  },
+  {
+    "uuid": "ab116df1-76f3-4379-8787-fc208b0adaea",
+    "hullName": "SMS D'Amore",
+    "vesselClass": "U-Boat",
+    "sankYear": 1915,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 3291,
+    "estBullionUsd": 303000000,
+    "latitude": 15.53,
+    "longitude": 137.751,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 1058,
+      "recoveredPct": 71
+    }
+  },
+  {
+    "uuid": "61b152dd-a7f7-4125-955e-08ccae26cda3",
+    "hullName": "USS Breitenberg",
+    "vesselClass": "Steamer",
+    "sankYear": 1824,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 1815,
+    "estBullionUsd": 373000000,
+    "latitude": 23.391,
+    "longitude": 70.464,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 2872,
+      "recoveredPct": 63
+    }
+  },
+  {
+    "uuid": "072afacd-aa04-4281-8701-d208cf3b1903",
+    "hullName": "RMS Walker",
+    "vesselClass": "Clipper",
+    "sankYear": 1771,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 1988,
+    "estBullionUsd": 334000000,
+    "latitude": 51.609,
+    "longitude": 123.201,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 3765,
+      "recoveredPct": 11
+    }
+  },
+  {
+    "uuid": "877c38d1-0be1-4605-91f0-42b4612666b0",
+    "hullName": "USS Bartoletti",
+    "vesselClass": "Liner",
+    "sankYear": 1851,
+    "oceanRegion": "Mediterranean",
+    "depthM": 1199,
+    "estBullionUsd": 326000000,
+    "latitude": null,
+    "longitude": null,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 1511,
+      "recoveredPct": 36
+    }
+  },
+  {
+    "uuid": "7c3c6a10-d316-446f-867b-c08fc9b3fa97",
+    "hullName": "USS Spinka",
+    "vesselClass": "Liner",
+    "sankYear": 1925,
+    "oceanRegion": "Mediterranean",
+    "depthM": 5259,
+    "estBullionUsd": 115000000,
+    "latitude": 58.409,
+    "longitude": 112.271,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 2543,
+      "recoveredPct": 39
+    }
+  },
+  {
+    "uuid": "63b307af-3105-4b4a-a23c-8e69dab8553f",
+    "hullName": "HMS Greenfelder",
+    "vesselClass": "Clipper",
+    "sankYear": 1933,
+    "oceanRegion": "Mediterranean",
+    "depthM": 206,
+    "estBullionUsd": 433000000,
+    "latitude": 50.562,
+    "longitude": 102.357,
+    "manifest": {
+      "primaryCargo": "",
+      "tonnage": 4080,
+      "recoveredPct": 3
+    }
+  },
+  {
+    "uuid": "f2d14a9c-6a9e-4565-b634-6313d620de40",
+    "hullName": "SMS Rogahn",
+    "vesselClass": "Ironclad",
+    "sankYear": 1700,
+    "oceanRegion": "South Pacific",
+    "depthM": 4224,
+    "estBullionUsd": 430000000,
+    "latitude": 42.578,
+    "longitude": -20.21,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 3406,
+      "recoveredPct": 18
+    }
+  },
+  {
+    "uuid": "a1405dc4-4c26-4cbc-b3ad-dbe1a68ef318",
+    "hullName": "SMS Douglas",
+    "vesselClass": "Frigate",
+    "sankYear": 1778,
+    "oceanRegion": "Sunda Strait",
+    "depthM": 2042,
+    "estBullionUsd": 334000000,
+    "latitude": -28.781,
+    "longitude": -131.967,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 2383,
+      "recoveredPct": 31
+    }
+  },
+  {
+    "uuid": "de44e5fb-4896-433c-97e2-b8f8e94bb669",
+    "hullName": "HMS Hessel",
+    "vesselClass": "U-Boat",
+    "sankYear": 1895,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 5158,
+    "estBullionUsd": 55000000,
+    "latitude": -25.958,
+    "longitude": 147.639,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 1627,
+      "recoveredPct": 18
+    }
+  },
+  {
+    "uuid": "337a99b4-7cd6-4804-94dc-01379de4cd93",
+    "hullName": "MV Pouros",
+    "vesselClass": "Liner",
+    "sankYear": 1942,
+    "oceanRegion": "South Pacific",
+    "depthM": 4943,
+    "estBullionUsd": 2000000,
+    "latitude": -3.387,
+    "longitude": 93.249,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 2993,
+      "recoveredPct": 19
+    }
+  },
+  {
+    "uuid": "2527491b-8726-4704-affd-882ab39e0dda",
+    "hullName": "SMS Botsford",
+    "vesselClass": "Clipper",
+    "sankYear": 1806,
+    "oceanRegion": "Mediterranean",
+    "depthM": 640,
+    "estBullionUsd": 168000000,
+    "latitude": 55.5,
+    "longitude": 69.956,
+    "manifest": {
+      "primaryCargo": "Mercury flasks",
+      "tonnage": 3714,
+      "recoveredPct": 29
+    }
+  },
+  {
+    "uuid": "aea58d12-5cde-483e-94e8-b2629d6fe41e",
+    "hullName": "MV Lesch",
+    "vesselClass": "Ironclad",
+    "sankYear": 1781,
+    "oceanRegion": "South Pacific",
+    "depthM": 3588,
+    "estBullionUsd": 340000000,
+    "latitude": -35.856,
+    "longitude": -23.312,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 993,
+      "recoveredPct": 6
+    }
+  },
+  {
+    "uuid": "3ec8c677-15b1-4d00-8151-809e78cf6b9b",
+    "hullName": "USS Paucek",
+    "vesselClass": "Steamer",
+    "sankYear": 1821,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 4901,
+    "estBullionUsd": 41000000,
+    "latitude": -48.668,
+    "longitude": 153.084,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 2515,
+      "recoveredPct": 67
+    }
+  },
+  {
+    "uuid": "2e15ed16-9744-4187-ba86-c6033447161a",
+    "hullName": "MV Klocko",
+    "vesselClass": "Frigate",
+    "sankYear": 1845,
+    "oceanRegion": "South Pacific",
+    "depthM": 3731,
+    "estBullionUsd": 348000000,
+    "latitude": -35.009,
+    "longitude": -76.879,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 2223,
+      "recoveredPct": 60
+    }
+  },
+  {
+    "uuid": "a86a7e57-9413-4742-a047-ff484053c95f",
+    "hullName": "RMS Wyman",
+    "vesselClass": "Clipper",
+    "sankYear": 1764,
+    "oceanRegion": "South Pacific",
+    "depthM": 170,
+    "estBullionUsd": 455000000,
+    "latitude": 56.833,
+    "longitude": 24.753,
+    "manifest": {
+      "primaryCargo": "Porcelain",
+      "tonnage": 559,
+      "recoveredPct": 26
+    }
+  },
+  {
+    "uuid": "b853b744-b76f-4b78-8017-cbd64a45696a",
+    "hullName": "MV Feest",
+    "vesselClass": "U-Boat",
+    "sankYear": 1834,
+    "oceanRegion": "Caribbean Basin",
+    "depthM": 3101,
+    "estBullionUsd": 272000000,
+    "latitude": -14.88,
+    "longitude": -81.299,
+    "manifest": {
+      "primaryCargo": "Tea chests",
+      "tonnage": 969,
+      "recoveredPct": 10
+    }
+  },
+  {
+    "uuid": "6a789988-c3bd-4fa6-bbc0-b0585e636dbe",
+    "hullName": "SS Tillman",
+    "vesselClass": "Clipper",
+    "sankYear": 1890,
+    "oceanRegion": "North Atlantic",
+    "depthM": 4335,
+    "estBullionUsd": 97000000,
+    "latitude": 56.813,
+    "longitude": -15.381,
+    "manifest": {
+      "primaryCargo": "Spices",
+      "tonnage": 1865,
+      "recoveredPct": 53
+    }
+  },
+  {
+    "uuid": "00443e22-6aaa-4610-9c60-7dc984984fd4",
+    "hullName": "SS Rempel",
+    "vesselClass": "U-Boat",
+    "sankYear": 1694,
+    "oceanRegion": "Mediterranean",
+    "depthM": 848,
+    "estBullionUsd": 101000000,
+    "latitude": 18.89,
+    "longitude": -104.194,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 2375,
+      "recoveredPct": 62
+    }
+  },
+  {
+    "uuid": "99beb3dd-b4bd-484c-89c7-04bf01f5db3d",
+    "hullName": "MV Hoppe",
+    "vesselClass": "U-Boat",
+    "sankYear": 1739,
+    "oceanRegion": "South Pacific",
+    "depthM": 2609,
+    "estBullionUsd": 346000000,
+    "latitude": -51.644,
+    "longitude": -149.724,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 4196,
+      "recoveredPct": 76
+    }
+  },
+  {
+    "uuid": "ab9d6f9a-5d92-46e5-8b56-5ed5178f0274",
+    "hullName": "SS Greenfelder",
+    "vesselClass": "Frigate",
+    "sankYear": 1832,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 3803,
+    "estBullionUsd": 179000000,
+    "latitude": -31.354,
+    "longitude": -17.465,
+    "manifest": {
+      "primaryCargo": "Munitions",
+      "tonnage": 2561,
+      "recoveredPct": 43
+    }
+  },
+  {
+    "uuid": "39c5af26-3ea6-4382-934d-8bc530a6ebee",
+    "hullName": "HMS Kutch",
+    "vesselClass": "U-Boat",
+    "sankYear": 1821,
+    "oceanRegion": "South Pacific",
+    "depthM": 1871,
+    "estBullionUsd": 9000000,
+    "latitude": -29.195,
+    "longitude": 110.601,
+    "manifest": {
+      "primaryCargo": "Bullion",
+      "tonnage": 3243,
+      "recoveredPct": 14
+    }
+  },
+  {
+    "uuid": "ceb9801a-9c80-4923-8fda-70a131da7f6a",
+    "hullName": "SMS Metz",
+    "vesselClass": "Galleon",
+    "sankYear": 1927,
+    "oceanRegion": "Indian Ocean",
+    "depthM": 3025,
+    "estBullionUsd": 35000000,
+    "latitude": 34.122,
+    "longitude": 59.357,
+    "manifest": {
+      "primaryCargo": "Silver specie",
+      "tonnage": 2474,
+      "recoveredPct": 72
+    }
+  }
+]

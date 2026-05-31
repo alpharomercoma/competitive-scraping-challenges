@@ -1,0 +1,122 @@
+[
+  {
+    "variant": 0,
+    "words": [
+      "victor",
+      "echo",
+      "zulu",
+      "kilo"
+    ],
+    "answer": "victor echo zulu kilo"
+  },
+  {
+    "variant": 1,
+    "words": [
+      "romeo",
+      "charlie",
+      "bravo",
+      "golf"
+    ],
+    "answer": "romeo charlie bravo golf"
+  },
+  {
+    "variant": 2,
+    "words": [
+      "alpha",
+      "golf",
+      "quebec",
+      "mike"
+    ],
+    "answer": "alpha golf quebec mike"
+  },
+  {
+    "variant": 3,
+    "words": [
+      "november",
+      "papa",
+      "delta",
+      "foxtrot"
+    ],
+    "answer": "november papa delta foxtrot"
+  },
+  {
+    "variant": 4,
+    "words": [
+      "quebec",
+      "zulu",
+      "victor",
+      "lima"
+    ],
+    "answer": "quebec zulu victor lima"
+  },
+  {
+    "variant": 5,
+    "words": [
+      "mike",
+      "whiskey",
+      "hotel",
+      "romeo"
+    ],
+    "answer": "mike whiskey hotel romeo"
+  },
+  {
+    "variant": 6,
+    "words": [
+      "echo",
+      "kilo",
+      "quebec",
+      "zulu"
+    ],
+    "answer": "echo kilo quebec zulu"
+  },
+  {
+    "variant": 7,
+    "words": [
+      "november",
+      "romeo",
+      "charlie",
+      "tango"
+    ],
+    "answer": "november romeo charlie tango"
+  },
+  {
+    "variant": 8,
+    "words": [
+      "hotel",
+      "mike",
+      "oscar",
+      "november"
+    ],
+    "answer": "hotel mike oscar november"
+  },
+  {
+    "variant": 9,
+    "words": [
+      "mike",
+      "kilo",
+      "victor",
+      "quebec"
+    ],
+    "answer": "mike kilo victor quebec"
+  },
+  {
+    "variant": 10,
+    "words": [
+      "romeo",
+      "lima",
+      "tango",
+      "foxtrot"
+    ],
+    "answer": "romeo lima tango foxtrot"
+  },
+  {
+    "variant": 11,
+    "words": [
+      "romeo",
+      "zulu",
+      "papa",
+      "golf"
+    ],
+    "answer": "romeo zulu papa golf"
+  }
+]

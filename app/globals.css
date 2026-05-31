@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+/* sugar-high code highlighting — terminal-noir token palette.
+   Differentiated hues (lime / sky / amber / sand) so tokens are legible and
+   distinct on the near-black code background; comments lifted for readability. */
+:root {
+  --sh-keyword: #ccff4d;     /* lime — keywords (brand) */
+  --sh-string: #e6c07b;      /* warm sand — strings */
+  --sh-comment: #6f7d74;     /* muted grey-green — readable, not invisible */
+  --sh-identifier: #dfe6dc;  /* near-white — identifiers */
+  --sh-property: #b7e88a;    /* light green — object properties */
+  --sh-entity: #ffb43a;      /* amber — function calls/defs */
+  --sh-jsxliterals: #ff9e6d; /* coral — jsx literals */
+  --sh-class: #8fd6ff;       /* sky blue — classes/types (pops) */
+  --sh-sign: #9aa39c;        /* light grey — operators/punctuation */
+}
+
+@theme {
+  /* ── greynet · terminal noir ─────────────────────────────── */
+  --color-void: #07090a;
+  --color-carbon: #0d100f;
+  --color-panel: #111614;
+  --color-edge: #222a27;
+  --color-edge-bright: #33403b;
+  --color-signal: #ccff4d;
+  --color-signal-dim: #8fae3a;
+  --color-amber: #ffb43a;
+  --color-danger: #ff5d5d;
+  --color-bone: #e7ede4;
+  --color-ash: #859089;
+  --color-ash-dim: #525a55;
+
+  /* ── OmniCorp · clinical megacorp ────────────────────────── */
+  --color-paper: #f1f0e9;
+  --color-paper-2: #e7e5da;
+  --color-omni-ink: #0e2138;
+  --color-omni-teal: #176a63;
+  --color-omni-teal-dim: #4f8c87;
+  --color-rule: #d4d2c5;
+  --color-omni-muted: #5b6364;
+
+  /* ── The Syndicate · typewriter dossier noir ─────────────── */
+  --color-noir: #0c0a0a;
+  --color-noir-panel: #16110f;
+  --color-blood: #c9342e;
+  --color-blood-dim: #8f2a26;
+  --color-parchment: #d8cbb0;
+  --color-bone2: #e8e1d3;
+  --color-noir-muted: #8c8073;
+  --color-noir-edge: #2a201d;
+
+  /* ── Specimen · containment vault ────────────────────────── */
+  --color-vault: #070a0c;
+  --color-vault-panel: #0e1417;
+  --color-hazard: #f0b429;
+  --color-clinical: #45d6c0;
+  --color-vault-edge: #1b272b;
+  --color-vault-muted: #7c8a8e;
+  --color-vault-bone: #dfe7e6;
+
+  /* ── type ────────────────────────────────────────────────── */
+  --font-display: var(--font-chakra), "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-grotesk: var(--font-hanken), system-ui, sans-serif;
+  --font-elite: var(--font-elite), "Courier New", monospace;
+}
+
+/* ── platform default (dark) ───────────────────────────────── */
+body {
+  background: var(--color-void);
+  color: var(--color-bone);
+  font-family: var(--font-mono);
+}
+
+/* Grain overlay — applied via .grain on a positioned ancestor. */
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Scanlines — subtle horizontal CRT lines for the dark theme. */
+.scanlines::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.022) 0px,
+    rgba(255, 255, 255, 0.022) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* Acid glow for signal accents. */
+.glow-signal {
+  text-shadow: 0 0 18px rgba(204, 255, 77, 0.45);
+}
+.box-glow {
+  box-shadow: 0 0 0 1px rgba(204, 255, 77, 0.25), 0 0 30px -8px rgba(204, 255, 77, 0.4);
+}
+
+/* Blinking terminal caret. */
+.caret::after {
+  content: "▋";
+  margin-left: 0.15em;
+  color: var(--color-signal);
+  animation: blink 1.05s steps(2, start) infinite;
+}
+@keyframes blink {
+  to {
+    opacity: 0;
+  }
+}
+
+/* Staggered page-load reveal. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise {
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes scan-sweep {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+/* OmniCorp paper grain — warmer, fainter. */
+.paper-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--color-signal);
+  color: var(--color-void);
+}
+
+/*
+ * Honeypot / anti-scrape markup. Decoy rows and junk text fragments carry these
+ * opaque utility classes; CSS removes them from layout so the page renders clean
+ * for a human (and for rendered-text / innerText scraping), while naive raw-HTML
+ * parsers (textContent, BeautifulSoup without display checks) ingest the noise.
+ * Defeat it the way the talk teaches: read the JSON API, or use rendered text /
+ * strip nodes carrying these classes.
+ */
+.idx-decoy,
+.tok-x {
+  display: none !important;
+}
+
