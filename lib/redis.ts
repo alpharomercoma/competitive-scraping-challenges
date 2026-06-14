@@ -214,11 +214,25 @@ declare global {
   var __memoryRedis: MemoryRedis | undefined;
 }
 
+/**
+ * Resolve the Upstash REST credentials from whichever naming scheme is present.
+ * Direct Upstash integrations expose `UPSTASH_REDIS_REST_*`; the Vercel
+ * Marketplace "KV" integration (also Upstash under the hood) exposes
+ * `KV_REST_API_URL` / `KV_REST_API_TOKEN`. Both are the same REST endpoint +
+ * full-access token, so accept either. (`KV_URL`/`REDIS_URL` are `rediss://`
+ * TCP URLs for non-REST clients — deliberately ignored here.)
+ */
+function restCredentials(): { url: string; token: string } | null {
+  const url = process.env.UPSTASH_REDIS_REST_URL ?? process.env.KV_REST_API_URL;
+  const token =
+    process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.KV_REST_API_TOKEN;
+  return url && token ? { url, token } : null;
+}
+
 function makeRedis(): RedisLike {
-  const url = process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (url && token) {
-    return new Redis({ url, token }) as unknown as RedisLike;
+  const creds = restCredentials();
+  if (creds) {
+    return new Redis(creds) as unknown as RedisLike;
   }
   // Reuse one mock across hot reloads / route invocations in the same process.
   if (!globalThis.__memoryRedis) globalThis.__memoryRedis = new MemoryRedis();
@@ -227,5 +241,4 @@ function makeRedis(): RedisLike {
 
 export const redis: RedisLike = makeRedis();
 
-export const usingMemoryRedis =
-  !process.env.UPSTASH_REDIS_REST_URL || !process.env.UPSTASH_REDIS_REST_TOKEN;
+export const usingMemoryRedis = restCredentials() === null;

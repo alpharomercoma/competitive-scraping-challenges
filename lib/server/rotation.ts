@@ -1,5 +1,5 @@
 import "server-only";
-import { redis } from "../redis";
+import { redis, usingMemoryRedis } from "../redis";
 import type { LimitResult } from "../ratelimit";
 
 /**
@@ -24,7 +24,8 @@ export const ROTATION_COOLDOWN = Number(process.env.ROTATION_COOLDOWN ?? 90); //
 export function rotationEnabled(): boolean {
   if (process.env.ROTATION_FORCE === "1") return true;
   if (process.env.ROTATION_DISABLED === "1") return false;
-  return Boolean(process.env.UPSTASH_REDIS_REST_URL);
+  // Enable once a persistent Redis is wired up (either naming scheme).
+  return !usingMemoryRedis;
 }
 
 export async function rotationGate(scope: string, tokenId: string, ip: string): Promise<LimitResult> {
